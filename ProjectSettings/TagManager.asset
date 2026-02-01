@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - WallLeft
+  - WallDeath
+  - WallTop
+  - WallRight
+  - Paddle
+  - Brick
+  - Ball
+  - Bullet
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 650057539
+    locked: 0
+  - name: Paddle
+    uniqueID: 789310971
+    locked: 0
+  - name: Ball
+    uniqueID: 38941921
+    locked: 0
+  - name: Brick
+    uniqueID: 1285519725
+    locked: 0
